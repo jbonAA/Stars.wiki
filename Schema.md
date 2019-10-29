@@ -24,7 +24,7 @@
 | claimed     | boolean   | not null                  |
 | hours       | string    | not null                  |
 
-##Reviews
+## Reviews
 
 | Column Name | Data Type |  Details |
 |:-----------:|:---------:|:--------:|
