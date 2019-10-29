@@ -1,0 +1,50 @@
+## Users
+
+|   Column Name   | Data Type |          Details          |
+|:---------------:|:---------:|:-------------------------:|
+|        id       |  integer  |   not null, primary key   |
+|       name      |   string  | not null, indexed, unique |
+|     location    |   string  |          not null         |
+| password_digest |   string  |          not null         |
+|  session_token  |   string  | not null, indexed, unique |
+|    created_at   |  datetime |          not null         |
+|    updated_at   |  datetime |                           |
+
+## Business
+
+| Column Name | Data Type | Details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| name        | string    | not null, indexed, unique |
+| description | string    | not null                  |
+| location    | string    | not null, unique          |
+| opened      | string    | not null                  |
+| phone       | string    | not null, unique          |
+| claimed     | boolean   | not null                  |
+| hours       | string    | not null                  |
+
+
+## Business Reviews
+
+| Column Name | Data Type |          Details          |
+|:-----------:|:---------:|:-------------------------:|
+|      id     |  integer  |   not null, primary key   |
+|  review_id  |  integer  | not null, indexed, unique |
+| business_id |  integer  | not null, indexed, unique |
+
+## User Reviews
+
+| Column Name | Data Type |          Details          |
+|:-----------:|:---------:|:-------------------------:|
+|      id     |  integer  |   not null, primary key   |
+|  review_id  |  integer  | not null, indexed, unique |
+|   user_id   |  integer  |     not null, indexed     |
+
+## User Bookmarks
+
+| Column Name | Data Type |        Details        |
+|:-----------:|:---------:|:---------------------:|
+|      id     |  integer  | not null, primary key |
+|   user_id   |  integer  |   not null, indexed   |
+| business_id |  integer  |   not null, indexed   |
+
