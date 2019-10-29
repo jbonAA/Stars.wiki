@@ -4,6 +4,7 @@
 |:---------------:|:---------:|:-------------------------:|
 |        id       |  integer  |   not null, primary key   |
 |       name      |   string  | not null, indexed, unique |
+|      email      |   string  | not null, indexed, unique |
 |     location    |   string  |          not null         |
 | password_digest |   string  |          not null         |
 |  session_token  |   string  | not null, indexed, unique |
