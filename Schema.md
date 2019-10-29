@@ -18,11 +18,12 @@
 | name        | string    | not null, indexed, unique |
 | description | string    | not null                  |
 | location    | string    | not null, unique          |
-| stars       | integer   | 
-| opened      | string    | not null                  |
+| stars       | integer   |                           |
+| established | string    | not null                  |
 | phone       | string    | not null, unique          |
 | claimed     | boolean   | not null                  |
 | hours       | string    | not null                  |
+| open        | boolean   | not null                  |
 
 ## Reviews
 
