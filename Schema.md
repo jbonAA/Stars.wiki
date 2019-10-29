@@ -18,11 +18,22 @@
 | name        | string    | not null, indexed, unique |
 | description | string    | not null                  |
 | location    | string    | not null, unique          |
+| stars       | integer   | 
 | opened      | string    | not null                  |
 | phone       | string    | not null, unique          |
 | claimed     | boolean   | not null                  |
 | hours       | string    | not null                  |
 
+##Reviews
+
+| Column Name | Data Type |  Details |
+|:-----------:|:---------:|:--------:|
+|    title    |   string  | not null |
+| description |   string  | not null |
+| business_id |  integer  | not null |
+|   user_id   |  integer  | not null |
+|    stars    |  integer  | not null |
+|  created_at |  datetime | not null |
 
 ## Business Reviews
 
