@@ -11,7 +11,7 @@
 |    created_at   |  datetime |          not null         |
 |    updated_at   |  datetime |                           |
 
-## Business
+## Businesses
 
 | Column Name | Data Type | Details                   |
 |-------------|-----------|---------------------------|
@@ -31,7 +31,7 @@
 | hours       | string    | not null                  |
 | open        | boolean   | not null                  |
 
-## Dish
+## Dishes
 
 | Column Name | Data Type |        Details        |
 |:-----------:|:---------:|:---------------------:|
