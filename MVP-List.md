@@ -16,6 +16,8 @@
 * Shows average rating of all a business' reviews
 * #### Additional Features:
      * Allow logged in users to create a business
+     * Rotate pictures on business show page in background
+     * Include navigation arrows to display next four pictures
      * Utilize API call to allow users to search local businesses and see more that just seeded data
      * Apply opened boolean if current time falls within store hours
 ### 5. Users
