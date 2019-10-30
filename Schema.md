@@ -31,6 +31,18 @@
 | hours       | string    | not null                  |
 | open        | boolean   | not null                  |
 
+## Dish
+
+| Column Name | Data Type |        Details        |
+|:-----------:|:---------:|:---------------------:|
+|     name    |   string  |        not null       |
+| description |   string  |        not null       |
+| business_id |  integer  |        not null       |
+|      id     |  integer  | not null, primary key |
+|    price    |   string  |        not null       |
+|    stars    |  integer  |        not null       |
+|  created_at |  datetime |        not null       |
+
 ## Reviews
 
 | Column Name | Data Type |  Details |
@@ -48,6 +60,14 @@
 |:-----------:|:---------:|:-------------------------:|
 |      id     |  integer  |   not null, primary key   |
 |  review_id  |  integer  | not null, indexed, unique |
+| business_id |  integer  | not null, indexed, unique |
+
+## Business Dishes
+
+| Column Name | Data Type |          Details          |
+|:-----------:|:---------:|:-------------------------:|
+|      id     |  integer  |   not null, primary key   |
+|  dish_id    |  integer  | not null, indexed, unique |
 | business_id |  integer  | not null, indexed, unique |
 
 ## User Reviews
