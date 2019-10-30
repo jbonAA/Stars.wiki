@@ -18,6 +18,7 @@
 | id          | integer   | not null, primary key     |
 | name        | string    | not null, indexed, unique |
 | description | string    | not null                  |
+| website     | string    |                           |
 | location    | string    | not null, unique          |
 | stars       | integer   |                           |
 | established | string    | not null                  |
