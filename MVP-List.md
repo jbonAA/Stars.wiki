@@ -12,6 +12,7 @@
 ### 4. Businesses
 * All users can search businesses and see reviews
 * Business have a show page that include reviews, all information, and map
+* Includes list of the Business' dishes
 * Shows average rating of all a business' reviews
 * #### Additional Features:
      * Allow logged in users to create a business
@@ -24,5 +25,9 @@
 * #### Additional Features
      * Users can comment on other people's reviews
      * Users can have list of friends/follow others
+### 6. Dishes
+*Logged in users can bookmark their favorite dishes
+*Logged in users can write reviews for dishes
+
 
 
