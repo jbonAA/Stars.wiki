@@ -19,8 +19,12 @@
 | name        | string    | not null, indexed, unique |
 | description | string    | not null                  |
 | website     | string    |                           |
-| location    | string    | not null, unique          |
+| city        | string    | not null                  |
+| state       | string    | not null                  |
+| zip         | string    | not null                  |
+| address     | string    | not null                  |
 | stars       | integer   |                           |
+| price       | string    | not null                  |
 | established | string    | not null                  |
 | phone       | string    | not null, unique          |
 | claimed     | boolean   | not null                  |
