@@ -7,8 +7,8 @@
                 email:
                 location:
             }
-
         }
+
         business: {
             id: {
                 name:
@@ -22,8 +22,8 @@
                 hours:
                 open:
             }
-
         }
+
         reviews: {
             id: {
                 title:
@@ -32,27 +32,39 @@
                 user_id:
                 stars:
             }
-
         }
+
         userReviews: {
             id: {
                 review_id:
                 user_id:
             }
-
         }
+
         userBookmarks: {
             id: {
                 user_id:
                 business_id:
             }
-
         }
+
         businessReviews: {
             id: {
                 review_id:
                 business_id:
             }
+        }
 
+        ui: {
+            loading: true/false
+        }
+
+        errors: {
+            login: ["Incorrect username/password combination"],
+            chirpForm: ["Chirp body cannot be blank"],
+        }
+
+        session: { 
+            currentUserId: 
         }
     }
