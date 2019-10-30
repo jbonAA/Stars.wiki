@@ -26,8 +26,8 @@
      * Users can comment on other people's reviews
      * Users can have list of friends/follow others
 ### 6. Dishes
-*Logged in users can bookmark their favorite dishes
-*Logged in users can write reviews for dishes
+* Logged in users can bookmark their favorite dishes
+* Logged in users can write reviews for dishes
 
 
 
