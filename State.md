@@ -34,6 +34,23 @@
             }
         }
 
+        dishes: {
+            id: {
+                title: 
+                description: 
+                business_id: 
+                price: 
+                stars:
+            }
+        }
+
+        businessDishes: {
+            id: {
+                business_id:
+                dish_id:
+            }
+        }
+
         userReviews: {
             id: {
                 review_id:
