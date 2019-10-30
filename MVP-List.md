@@ -12,6 +12,7 @@
 ### 4. Businesses
 * All users can search businesses and see reviews
 * Business have a show page that include reviews, all information, and map
+* Shows average rating of all a business' reviews
 * #### Additional Features:
      * Allow logged in users to create a business
      * Utilize API call to allow users to search local businesses and see more that just seeded data
