@@ -20,3 +20,7 @@
 * POST /api/business  -- Create Business
 * GET /api/business/:id  -- Business Show
 
+### Dishes
+* GET api/business/:business_id/dishes -- Business Dishes Index
+* POST api/business/:business_id/dishes -- Create Business Dish
+* GET /api/business/:business_id/dishes/:id -- Show Dish
