@@ -24,24 +24,14 @@
 | zip         | string    | not null                  |
 | address     | string    | not null                  |
 | stars       | integer   |                           |
+| delivery    | boolean   |                           |
+| takeout     | boolean   |                           |
 | price       | string    | not null                  |
 | established | string    | not null                  |
 | phone       | string    | not null, unique          |
 | claimed     | boolean   | not null                  |
 | hours       | string    | not null                  |
 | open        | boolean   | not null                  |
-
-## Dishes
-
-| Column Name | Data Type |        Details        |
-|:-----------:|:---------:|:---------------------:|
-|     name    |   string  |        not null       |
-| description |   string  |        not null       |
-| business_id |  integer  |        not null       |
-|      id     |  integer  | not null, primary key |
-|    price    |   string  |        not null       |
-|    stars    |  integer  |        not null       |
-|  created_at |  datetime |        not null       |
 
 ## Reviews
 
@@ -53,36 +43,3 @@
 |   user_id   |  integer  | not null |
 |    stars    |  integer  | not null |
 |  created_at |  datetime | not null |
-
-## Business Reviews
-
-| Column Name | Data Type |          Details          |
-|:-----------:|:---------:|:-------------------------:|
-|      id     |  integer  |   not null, primary key   |
-|  review_id  |  integer  | not null, indexed, unique |
-| business_id |  integer  | not null, indexed, unique |
-
-## Business Dishes
-
-| Column Name | Data Type |          Details          |
-|:-----------:|:---------:|:-------------------------:|
-|      id     |  integer  |   not null, primary key   |
-|  dish_id    |  integer  | not null, indexed, unique |
-| business_id |  integer  | not null, indexed, unique |
-
-## User Reviews
-
-| Column Name | Data Type |          Details          |
-|:-----------:|:---------:|:-------------------------:|
-|      id     |  integer  |   not null, primary key   |
-|  review_id  |  integer  | not null, indexed, unique |
-|   user_id   |  integer  |     not null, indexed     |
-
-## User Bookmarks
-
-| Column Name | Data Type |        Details        |
-|:-----------:|:---------:|:---------------------:|
-|      id     |  integer  | not null, primary key |
-|   user_id   |  integer  |   not null, indexed   |
-| business_id |  integer  |   not null, indexed   |
-
