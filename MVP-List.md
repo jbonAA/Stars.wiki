@@ -11,13 +11,16 @@
 
 ### 4. Businesses
 * All users can search businesses and see reviews
-* Business have a show page that include reviews, all information, and map
+* Business have a show page that include reviews, all information
 * Shows average rating of all a business' reviews
 
 ### 5. Reviews
 * Logged in users can create reviews for businesses
 * Reviews will be posted on business show page
 * Reviews will be updated on user show page
+
+### 6. Map
+* Business show page has map with marker
 
 
 
