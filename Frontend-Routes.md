@@ -4,28 +4,24 @@
        * Main Component
        * Footer
 
-* /
+* `/`
    * Splash
 
-* /login
+* `/login`
    * login_container
    * SessionForm
 
-* /signup
+* `/signup`
    * signup_container
    * SessionForm
 
-* /users/:id
-   * users_container
-   * UserShow
-
-* /business
-   * business_index_container
+* `/business`
+   * BusinessIndexContainer
    * BusinessIndex
    * BusinessIndexItem
 
-* /business/:id
-   * business_show_container
+* `/business/:id`
+   * BusinessShowContainer
    * BusinessShow
    * review_index_container
    * ReviewIndex
@@ -34,12 +30,3 @@
 * /business/:id/review/:id
    * review_form_container
    * ReviewForm
-
-* /business/:id/dishes
-   * dish_index_container
-   * DishIndex
-   * DishIndexItems
-
-* /business/:id/dishes/:id
-   * dish_show_container
-   * DishShow
