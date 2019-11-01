@@ -32,8 +32,8 @@
    * ReviewIndexItems
 
 * /business/:id/review/:id
-   * review_show_container
-   * ReviewShow
+   * review_form_container
+   * ReviewForm
 
 * /business/:id/dishes
    * dish_index_container
