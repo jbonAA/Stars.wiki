@@ -11,7 +11,7 @@
 |    created_at   |  datetime |          not null         |
 |    updated_at   |  datetime |                           |
 
-## Businesses
+## Restaurants
 
 | Column Name | Data Type | Details                   |
 |-------------|-----------|---------------------------|
@@ -35,11 +35,11 @@
 
 ## Reviews
 
-| Column Name | Data Type |  Details |
-|:-----------:|:---------:|:--------:|
-|    title    |   string  | not null |
-| description |   string  | not null |
-| business_id |  integer  | not null |
-|   user_id   |  integer  | not null |
-|    stars    |  integer  | not null |
-|  created_at |  datetime | not null |
+| Column Name  | Data Type |  Details |
+|:------------:|:---------:|:--------:|
+|    title     |   string  | not null |
+| description  |   string  | not null |
+|restaurant_id |  integer  | not null |
+|   user_id    |  integer  | not null |
+|    stars     |  integer  | not null |
+|  created_at  |  datetime | not null |
