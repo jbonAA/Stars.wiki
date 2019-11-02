@@ -9,11 +9,11 @@
 
 * `/login`
    * login_container
-   * SessionForm
+   * Login
 
 * `/signup`
    * signup_container
-   * SessionForm
+   * Signup
 
 * `/restaurant`
    * RestaurantIndexContainer
