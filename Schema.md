@@ -29,9 +29,7 @@
 | price       | string    | not null                  |
 | established | string    | not null                  |
 | phone       | string    | not null, unique          |
-| claimed     | boolean   | not null                  |
 | hours       | string    | not null                  |
-| open        | boolean   | not null                  |
 
 ## Reviews
 
