@@ -15,14 +15,14 @@
    * signup_container
    * SessionForm
 
-* `/business`
-   * BusinessIndexContainer
-   * BusinessIndex
-   * BusinessIndexItem
+* `/restaurant`
+   * RestaurantIndexContainer
+   * RestaurantIndex
+   * RestaurantIndexItem
 
-* `/business/:id`
-   * BusinessShowContainer
-   * BusinessShow
+* `/restaurant/:id`
+   * RestaurantShowContainer
+   * RestaurantShow
    * review_index_container
    * ReviewIndex
    * ReviewIndexItems
