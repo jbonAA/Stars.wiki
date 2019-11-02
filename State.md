@@ -9,7 +9,7 @@
             }
         }
 
-        business: {
+        restaurant: {
             id: {
                 name:
                 description:
@@ -28,7 +28,7 @@
             id: {
                 title:
                 description:
-                business_id:
+                restaurant_id:
                 user_id:
                 stars:
             }
