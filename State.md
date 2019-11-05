@@ -3,36 +3,49 @@
     entities: {
         users: {
             id: {
-                name: 
+                first:
+                last:
                 email:
-                location:
+                zip:
             }
         }
+        
+        * users `has_many` reviews
+
 
         restaurant: {
             id: {
                 name:
                 description:
                 website:
-                location:
+                city:
+                state:
+                zip:
+                address:
+                delivery:
+                takeout:
                 stars:
                 established:
                 phone:
-                claimed:
                 hours:
                 open:
             }
         }
 
+        * restaurant `has_many` reviews
+
         reviews: {
             id: {
                 title:
                 description:
-                restaurant_id:
-                user_id:
+                restaurantId:
+                userId:
                 stars:
             }
         }
+
+        * reviews `belongs_to` user
+        * reviews `belongs_to` restaurant
 
         ui: {
             loading: true/false
