@@ -4,4 +4,4 @@ Welcome to the Stars wiki!
 * [Frontend Routes](https://github.com/jbonAA/Stars/wiki/Frontend-Routes)
 * [MVP List](https://github.com/jbonAA/Stars/wiki/MVP-List)
 * [Sample State]()
-* [Schema]()
+* [Schema](https://github.com/jbonAA/Stars/wiki/Schema)
