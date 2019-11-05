@@ -10,7 +10,7 @@
             }
         }
         
-        * users `has_many` reviews
+        * user `has_many` reviews
 
 
         restaurant: {
@@ -44,8 +44,8 @@
             }
         }
 
-        * reviews `belongs_to` user
-        * reviews `belongs_to` restaurant
+        * review `belongs_to` user
+        * review `belongs_to` restaurant
 
         ui: {
             loading: true/false
