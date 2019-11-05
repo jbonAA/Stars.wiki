@@ -44,6 +44,6 @@
 |-----------------|-----------|-----------------------|
 | `title`         | string    | not null              |
 | `description`   | string    | not null              |
-| `restaurant_id` | integer   | not null, foreign_key |
-| `user_id`       | integer   | not null, foreign_key |
+| `restaurant_id` | integer   | not null, foreign key |
+| `user_id`       | integer   | not null, foreign key |
 | `created_at`    | datetime  | not null              |
