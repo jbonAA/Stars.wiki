@@ -1,4 +1,4 @@
-## `Users`
+## `users`
 
 | Column Name       | Data Type | Details                   |
 |-------------------|-----------|---------------------------|
@@ -14,8 +14,9 @@
 
 * index on `email, unique: true`
 * index on `session_token, unique: true`
+* user `has_many` reviews
 
-## `Restaurants`
+## `restaurants`
 
 | Column Name   | Data Type | Details                   |
 |---------------|-----------|---------------------------|
@@ -37,8 +38,9 @@
 
 * index on `name`
 * index on `phone, unique: true`
+* restaurant `has_many` reviews
 
-## `Reviews`
+## `reviews`
 
 | Column Name     | Data Type | Details               |
 |-----------------|-----------|-----------------------|
@@ -47,3 +49,6 @@
 | `restaurant_id` | integer   | not null, foreign key |
 | `user_id`       | integer   | not null, foreign key |
 | `created_at`    | datetime  | not null              |
+
+* review `belong_to` restaurant
+* review `belongs_to` user
