@@ -1,7 +1,7 @@
 ## `Users`
 
-|   Column Name     | Data Type |          Details          |
-|:-----------------:|:---------:|:-------------------------:|
+| Column Name       | Data Type | Details                   |
+|-------------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
 | `first`           | string    | not null                  |
 | `last`            | string    | not null                  |
@@ -10,7 +10,7 @@
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
-| `updated_at`      | datetime  |                           |
+| `updated_at`      | string    | not null                  |
 
 * index on `email, unique: true`
 * index on `session_token, unique: true`
@@ -40,11 +40,10 @@
 
 ## `Reviews`
 
-| Column Name    | Data Type |  Details |
-|:--------------:|:---------:|:--------:|
-|    `title`     |   string  | not null |
-| `description`  |   string  | not null |
-|`restaurant_id` |  integer  | not null |
-|   `user_id`    |  integer  | not null |
-|    `stars`     |  integer  | not null |
-|  `created_at`  |  datetime | not null |
+| Column Name     | Data Type | Details  |
+|-----------------|-----------|----------|
+| `title`         | string    | not null |
+| `description`   | string    | not null |
+| `restaurant_id` | integer   | not null |
+| `user_id`       | integer   | not null |
+| `created_at`    | datetime  | not null |
