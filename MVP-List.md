@@ -1,3 +1,8 @@
+## MVP List
+
+Stars, a Yelp clone, is an application that allows users to view restaurants in their area. Additionally, when 
+logged in, they can submit reviews that can be viewed by other users.
+
 ### 1. Hosting on Heroku 
 
 ### 2. New account creation, login, and guest/demo login
