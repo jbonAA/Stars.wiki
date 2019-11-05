@@ -1,32 +1,32 @@
+### Frontend Routes
+
+Components are organized as follows:
+
 * Root
    *  App
        * NavBar
        * Main Component
        * Footer
 
+The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
+
 * `/`
    * Splash
 
 * `/login`
-   * login_container
    * Login
 
 * `/signup`
-   * signup_container
    * Signup
 
 * `/restaurant`
-   * RestaurantIndexContainer
    * RestaurantIndex
-   * RestaurantIndexItem
+      * RestaurantIndexItem
 
 * `/restaurant/:id`
-   * RestaurantShowContainer
    * RestaurantShow
-   * review_index_container
-   * ReviewIndex
-   * ReviewIndexItems
+      * ReviewIndex
+         * ReviewIndexItems
 
-* /business/:id/review/:id
-   * review_form_container
+* `/business/:id/review/:id`
    * ReviewForm
