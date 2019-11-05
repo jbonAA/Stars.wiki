@@ -40,10 +40,10 @@
 
 ## `Reviews`
 
-| Column Name     | Data Type | Details  |
-|-----------------|-----------|----------|
-| `title`         | string    | not null |
-| `description`   | string    | not null |
-| `restaurant_id` | integer   | not null |
-| `user_id`       | integer   | not null |
-| `created_at`    | datetime  | not null |
+| Column Name     | Data Type | Details               |
+|-----------------|-----------|-----------------------|
+| `title`         | string    | not null              |
+| `description`   | string    | not null              |
+| `restaurant_id` | integer   | not null, foreign_key |
+| `user_id`       | integer   | not null, foreign_key |
+| `created_at`    | datetime  | not null              |
