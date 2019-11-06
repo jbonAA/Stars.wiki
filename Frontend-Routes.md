@@ -14,19 +14,19 @@ The following routes, defined in `App`, will render components between `NavBar` 
    * Splash
 
 * `/login`
-   * Login
+   * LoginForm
 
 * `/signup`
-   * Signup
+   * SignupForm
 
 * `/restaurant`
    * RestaurantIndex
       * RestaurantIndexItem
 
-* `/restaurant/:id`
+* `/restaurant/:restaurantId`
    * RestaurantShow
       * ReviewIndex
          * ReviewIndexItems
 
-* `/business/:id/review/:id`
+* `/restaurant/:restaurantId/review/:reviewId`
    * ReviewForm
