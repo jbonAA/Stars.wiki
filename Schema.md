@@ -1,6 +1,6 @@
 ## `users`
 
-| Column Name       | Data Type | Details                   |
+| column name       | data type | details                   |
 |-------------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
 | `first`           | string    | not null                  |
@@ -18,7 +18,7 @@
 
 ## `restaurants`
 
-| Column Name   | Data Type | Details                   |
+| column name   | data type | details                   |
 |---------------|-----------|---------------------------|
 | `id`          | integer   | not null, primary key     |
 | `name`        | string    | not null, indexed         |
@@ -42,7 +42,7 @@
 
 ## `reviews`
 
-| Column Name     | Data Type | Details               |
+| column name     | data type | details               |
 |-----------------|-----------|-----------------------|
 | `title`         | string    | not null              |
 | `description`   | string    | not null              |
