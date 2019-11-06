@@ -9,8 +9,6 @@
                 zip:
             }
         }
-        
-        * user `has_many` reviews
 
 
         restaurant: {
@@ -32,8 +30,6 @@
             }
         }
 
-        * restaurant `has_many` reviews
-
         reviews: {
             id: {
                 title:
@@ -43,9 +39,6 @@
                 stars:
             }
         }
-
-        * review `belongs_to` user
-        * review `belongs_to` restaurant
 
         ui: {
             loading: true/false
