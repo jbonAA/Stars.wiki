@@ -22,8 +22,8 @@
                 address: "941 Cole St",
                 delivery: true,
                 takeout: true,
-                stars: 0
-                phone: "(415) 564-5332"
+                stars: 0,
+                phone: "(415) 564-5332",
                 hours: [
                       "Mon: 8:00 am - 2:00 pm",
                       "Tue: 8:00 am - 2:00 pm",
@@ -38,10 +38,10 @@
 
         reviews: {
             id: 1 {
-                title: "Enjoyed the food!"
-                description: "I especially liked the sandwiches..."
-                restaurantId: 1
-                userId: 1
+                title: "Enjoyed the food!",
+                description: "I especially liked the sandwiches...",
+                restaurantId: 1,
+                userId: 1,
                 stars: 5
             }
         }
