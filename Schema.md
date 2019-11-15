@@ -32,7 +32,6 @@
 | `delivery`    | boolean   |                           |
 | `takeout`     | boolean   |                           |
 | `price`       | string    | not null                  |
-| `established` | string    | not null                  |
 | `phone`       | string    | not null, unique          |
 | `hours`       | string    | not null                  |
 
@@ -50,5 +49,5 @@
 | `user_id`       | integer   | not null, foreign key |
 | `created_at`    | datetime  | not null              |
 
-* review `belong_to` restaurant
+* review `belongs_to` restaurant
 * review `belongs_to` user
